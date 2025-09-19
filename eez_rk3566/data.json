@@ -1,0 +1,40 @@
+{
+	"last_time":	"2024.06.18 04:30",
+	"last_data":	{
+		"start_time_1":	21,
+		"start_time_2":	22,
+		"start_time_3":	23,
+		"stop_time_1":	22,
+		"stop_time_2":	23,
+		"stop_time_3":	24,
+		"sample_times_1":	2,
+		"sample_times_2":	2,
+		"sample_times_3":	2,
+		"motor_cw_seconds":	5,
+		"motor_ccw_seconds":	5,
+		"motor_stop_seconds":	5,
+		"unit_motor_cw_seconds":	"s",
+		"unit_motor_ccw_seconds":	"s",
+		"unit_motor_stop_seconds":	"s",
+		"motor_cw_seconds_1":	2,
+		"motor_ccw_seconds_1":	2,
+		"motor_stop_seconds_1":	2,
+		"unit_motor_cw_seconds_1":	"m",
+		"unit_motor_ccw_seconds_1":	"m",
+		"unit_motor_stop_seconds_1":	"m",
+		"address":	"",
+		"gateway":	"",
+		"dns":	"",
+		"phonenum":	"13695895062",
+		"rotational_speed":	10000,
+		"rotational_radius":	0,
+		"test_ccw_time":	5,
+		"test_wait_time_1":	2,
+		"test_cw_time":	5,
+		"test_wait_time_2":	2,
+		"test_sample_time":	2
+	},
+	"temp":	{
+		"2025-08-25":	[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+	}
+}
